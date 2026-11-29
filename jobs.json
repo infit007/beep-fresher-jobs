@@ -1,19 +1,19 @@
 {
-  "last_updated_utc": "2026-11-28T09:05:37.137339+00:00",
-  "last_updated_ist": "28 Nov 2026, 02:35 PM IST",
+  "last_updated_utc": "2026-11-29T09:01:28.646698+00:00",
+  "last_updated_ist": "29 Nov 2026, 02:31 PM IST",
   "stats": {
-    "raw_fetched": 229,
+    "raw_fetched": 233,
     "duplicates_removed": 3,
-    "total_live_jobs": 226,
+    "total_live_jobs": 230,
     "unique_cities_count": 6,
     "sources_breakdown": {
-      "Greenhouse ATS": 178,
+      "Greenhouse ATS": 181,
       "Lever ATS": 33,
       "Ashby ATS": 10,
       "Remotive": 3,
       "Jobicy": 0,
-      "Himalayas": 2,
-      "Arbeitnow": 3
+      "Himalayas": 0,
+      "Arbeitnow": 6
     },
     "model_used": "gemini-2.5-flash",
     "prompt_tokens": 0,
@@ -22,31 +22,9 @@
     "cost_this_run_usd": 0.0,
     "est_cost_per_1000_usd": 0.0,
     "est_cost_per_1000_inr": 0.0,
-    "duration_seconds": 163.23
+    "duration_seconds": 163.4
   },
   "jobs": [
-    {
-      "title": "Content - Intern",
-      "company": "Groww",
-      "raw_location": "Bengaluru, India",
-      "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
-      "source": "Greenhouse (groww)",
-      "id": "168e5381d79f9648",
-      "role": "Marketing & Growth",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Finance Content Creator",
-      "company": "Groww",
-      "raw_location": "Bengaluru, India",
-      "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5000706101",
-      "source": "Greenhouse (groww)",
-      "id": "189f3b86f3f29b2c",
-      "role": "Marketing & Growth",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
     {
       "title": "Sales Engineer",
       "company": "Druva",
@@ -56,17 +34,6 @@
       "id": "31f8c48df892b7d9",
       "role": "Software Engineering",
       "city": "Pune",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Consultant- Global Business Operations",
-      "company": "Inmobi",
-      "raw_location": "Bangalore",
-      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8377592",
-      "source": "Greenhouse (inmobi)",
-      "id": "e1822ee2e8ec6297",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -180,6 +147,39 @@
       "experience_level": "Internship"
     },
     {
+      "title": "Content - Intern",
+      "company": "Groww",
+      "raw_location": "Bengaluru, India",
+      "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
+      "source": "Greenhouse (groww)",
+      "id": "168e5381d79f9648",
+      "role": "Marketing & Growth",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Finance Content Creator",
+      "company": "Groww",
+      "raw_location": "Bengaluru, India",
+      "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5000706101",
+      "source": "Greenhouse (groww)",
+      "id": "189f3b86f3f29b2c",
+      "role": "Marketing & Growth",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Consultant- Global Business Operations",
+      "company": "Inmobi",
+      "raw_location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8377592",
+      "source": "Greenhouse (inmobi)",
+      "id": "e1822ee2e8ec6297",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
       "title": "Compliance, International Investigations Associate",
       "company": "Coinbase",
       "raw_location": "Remote - Luxembourg",
@@ -226,10 +226,10 @@
     {
       "title": "Account Development Representative - Canada",
       "company": "Samsara",
-      "raw_location": "Remote - Canada; Remote - Ontario; Remote - Quebec; Remote - Toronto",
-      "url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
+      "raw_location": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
+      "url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
       "source": "Greenhouse (samsara)",
-      "id": "a37c39116e27fea9",
+      "id": "b213b854a577ead0",
       "role": "Other",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -237,10 +237,10 @@
     {
       "title": "Account Development Representative - Canada",
       "company": "Samsara",
-      "raw_location": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
-      "url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
+      "raw_location": "Remote - Canada; Remote - Ontario; Remote - Quebec; Remote - Toronto",
+      "url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
       "source": "Greenhouse (samsara)",
-      "id": "b213b854a577ead0",
+      "id": "a37c39116e27fea9",
       "role": "Other",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -380,10 +380,10 @@
     {
       "title": "Implementation Consultant",
       "company": "Samsara",
-      "raw_location": "Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
-      "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
+      "raw_location": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
+      "url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418",
       "source": "Greenhouse (samsara)",
-      "id": "e24aaa2024e2f119",
+      "id": "099a1ff83115ce19",
       "role": "Other",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -391,10 +391,10 @@
     {
       "title": "Implementation Consultant",
       "company": "Samsara",
-      "raw_location": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
-      "url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418",
+      "raw_location": "Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
+      "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
       "source": "Greenhouse (samsara)",
-      "id": "099a1ff83115ce19",
+      "id": "e24aaa2024e2f119",
       "role": "Other",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -422,12 +422,45 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
+      "title": "Sales Engineer, Mid Market - Northeast",
+      "company": "Samsara",
+      "raw_location": "Remote - MA; Remote - NJ; Remote - NY; Remote - PA",
+      "url": "https://www.samsara.com/company/careers/roles/7848428?gh_jid=7848428",
+      "source": "Greenhouse (samsara)",
+      "id": "a239f3c34e06d102",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Sales Engineer - Mid Market - Southeast",
+      "company": "Samsara",
+      "raw_location": "Remote - FL; Remote - GA; Remote - NC",
+      "url": "https://www.samsara.com/company/careers/roles/8148274?gh_jid=8148274",
+      "source": "Greenhouse (samsara)",
+      "id": "5e7c2232b6a12b4d",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
       "title": "Sales Engineer, Mid Market - TOLA",
       "company": "Samsara",
       "raw_location": "Remote - OK; Remote - TX",
       "url": "https://www.samsara.com/company/careers/roles/7848459?gh_jid=7848459",
       "source": "Greenhouse (samsara)",
       "id": "f3e5cd21674021b1",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Sales Engineer - Mid Market - West",
+      "company": "Samsara",
+      "raw_location": "Remote - AZ; Remote - CO; Remote - NM; Remote - NV; Remote - OR; Remote - UT",
+      "url": "https://www.samsara.com/company/careers/roles/8148328?gh_jid=8148328",
+      "source": "Greenhouse (samsara)",
+      "id": "961cfd1a320024f1",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -442,6 +475,50 @@
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Associate, Marketing Technology",
+      "company": "Elastic",
+      "raw_location": "Bangalore, India",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068",
+      "source": "Greenhouse (elastic)",
+      "id": "85e5d8f88f3fe075",
+      "role": "Marketing & Growth",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "Business Analyst, Marketing-1 (Fixed Term)",
+      "company": "Elastic",
+      "raw_location": "Bangalore, India",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8177119&gh_jid=8177119",
+      "source": "Greenhouse (elastic)",
+      "id": "5602603bfef615ab",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Commercial Sales Engineer",
+      "company": "Datadog",
+      "raw_location": "Bangalore, India",
+      "url": "https://careers.datadoghq.com/detail/8326311?gh_jid=8326311",
+      "source": "Greenhouse (datadog)",
+      "id": "71ed9fb953681e57",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Customer Success Associate (Commercial Accounts)",
+      "company": "Datadog",
+      "raw_location": "Bangalore, India",
+      "url": "https://careers.datadoghq.com/detail/8222279?gh_jid=8222279",
+      "source": "Greenhouse (datadog)",
+      "id": "045a472ce547159e",
+      "role": "Other",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
     },
     {
       "title": "AP & Expenses Projects Analyst",
@@ -496,303 +573,6 @@
       "id": "c7271e34d7f929d1",
       "role": "Software Engineering",
       "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Applications Engineer 2",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/7781659",
-      "source": "Greenhouse (twilio)",
-      "id": "449ce78aa0737cde",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Machine Learning Engineer (L3)",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "source": "Greenhouse (twilio)",
-      "id": "f86e4b927f71221d",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Personalized Support Engineer",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
-      "source": "Greenhouse (twilio)",
-      "id": "9749b93ab560bcbb",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Personalized Support Engineer 2",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8406761",
-      "source": "Greenhouse (twilio)",
-      "id": "4d2394300699ecac",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Engineer (L2) SuperNetwork",
-      "company": "Twilio",
-      "raw_location": "Remote - Estonia",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
-      "source": "Greenhouse (twilio)",
-      "id": "822def4c4c3d18f6",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Technical Support Engineer 2",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-      "source": "Greenhouse (twilio)",
-      "id": "88617a49762c29ff",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Commercial Sales Engineer",
-      "company": "Datadog",
-      "raw_location": "Bangalore, India",
-      "url": "https://careers.datadoghq.com/detail/8326311?gh_jid=8326311",
-      "source": "Greenhouse (datadog)",
-      "id": "71ed9fb953681e57",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Customer Success Associate (Commercial Accounts)",
-      "company": "Datadog",
-      "raw_location": "Bangalore, India",
-      "url": "https://careers.datadoghq.com/detail/8222279?gh_jid=8222279",
-      "source": "Greenhouse (datadog)",
-      "id": "045a472ce547159e",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Accounting Analyst",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8401662",
-      "source": "Greenhouse (stripe)",
-      "id": "a945c09c384d1261",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Accounts Payable Analyst",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8411217",
-      "source": "Greenhouse (stripe)",
-      "id": "596ab6e9634e8f83",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "AR Analyst",
-      "company": "Stripe",
-      "raw_location": "Bangalore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8247127",
-      "source": "Greenhouse (stripe)",
-      "id": "af9f20d6dfe803b5",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Corporate Accounting Analyst (Bangalore)",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8273713",
-      "source": "Greenhouse (stripe)",
-      "id": "19e8d7d859194d70",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Credit Risk Operations Associate",
-      "company": "Stripe",
-      "raw_location": "Bangalore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8104748",
-      "source": "Greenhouse (stripe)",
-      "id": "1d8a6cc99169e078",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Finance and Strategy Data Analyst",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8364868",
-      "source": "Greenhouse (stripe)",
-      "id": "c4e652b39d5daedb",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Integration Engineer (Metronome)",
-      "company": "Stripe",
-      "raw_location": "Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8175647",
-      "source": "Greenhouse (stripe)",
-      "id": "ddd2af8196600c26",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Monetization Operations Analyst",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8247120",
-      "source": "Greenhouse (stripe)",
-      "id": "127b3fafa8cb92e9",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Processing Cost Analyst",
-      "company": "Stripe",
-      "raw_location": "IN-Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8324207",
-      "source": "Greenhouse (stripe)",
-      "id": "521365362e7cc855",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Social Media, Customer Support Associate",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=7962437",
-      "source": "Greenhouse (stripe)",
-      "id": "d798db761a2dc726",
-      "role": "Marketing & Growth",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Software Engineer, Core Technology",
-      "company": "Stripe",
-      "raw_location": "Bangalore",
-      "url": "https://stripe.com/jobs/search?gh_jid=7618977",
-      "source": "Greenhouse (stripe)",
-      "id": "ff710d4593a01639",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Engineer, Financial Business Insights",
-      "company": "Stripe",
-      "raw_location": "Bengaluru, India",
-      "url": "https://stripe.com/jobs/search?gh_jid=7543868",
-      "source": "Greenhouse (stripe)",
-      "id": "39729ad21ca846af",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Engineer, Payin",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8185012",
-      "source": "Greenhouse (stripe)",
-      "id": "c9442777fab0f303",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Engineer, Stripe Data Pipeline",
-      "company": "Stripe",
-      "raw_location": "Bangalore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209970",
-      "source": "Greenhouse (stripe)",
-      "id": "86e2d00e7f36e4d2",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Third Party Risk Analyst",
-      "company": "Stripe",
-      "raw_location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8189018",
-      "source": "Greenhouse (stripe)",
-      "id": "3d808c98edd6bf53",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Associate, Marketing Technology",
-      "company": "Elastic",
-      "raw_location": "Bangalore, India",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068",
-      "source": "Greenhouse (elastic)",
-      "id": "85e5d8f88f3fe075",
-      "role": "Marketing & Growth",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Business Analyst, Marketing-1 (Fixed Term)",
-      "company": "Elastic",
-      "raw_location": "Bangalore, India",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8177119&gh_jid=8177119",
-      "source": "Greenhouse (elastic)",
-      "id": "5602603bfef615ab",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Site Reliability Engineer",
-      "company": "Gusto",
-      "raw_location": "Denver, CO - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8394537",
-      "source": "Greenhouse (gusto)",
-      "id": "b7fdbde0f11cbdd5",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Field Marketing Coordinator, Upmarket",
-      "company": "Brex",
-      "raw_location": "Remote",
-      "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
-      "source": "Greenhouse (brex)",
-      "id": "96402e4f223a4a83",
-      "role": "Marketing & Growth",
-      "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -1467,26 +1247,92 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Air Operations Associate, Chennai",
-      "company": "Flexport",
-      "raw_location": "Chennai, India",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8411338",
-      "source": "Greenhouse (flexport)",
-      "id": "5a65a27be129d27b",
-      "role": "Data & Analytics",
-      "city": "Chennai",
-      "experience_level": "Fresher / Entry-Level"
+      "title": "Applications Engineer 2",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/7781659",
+      "source": "Greenhouse (twilio)",
+      "id": "449ce78aa0737cde",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Air Operations Associate, Gurugram",
-      "company": "Flexport",
-      "raw_location": "Gurugram",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8417156",
-      "source": "Greenhouse (flexport)",
-      "id": "4a4f361eb2aa3f61",
-      "role": "Data & Analytics",
-      "city": "Delhi NCR",
-      "experience_level": "Fresher / Entry-Level"
+      "title": "Machine Learning Engineer (L3)",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+      "source": "Greenhouse (twilio)",
+      "id": "f86e4b927f71221d",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Personalized Support Engineer",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
+      "source": "Greenhouse (twilio)",
+      "id": "9749b93ab560bcbb",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Personalized Support Engineer 2",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8406761",
+      "source": "Greenhouse (twilio)",
+      "id": "4d2394300699ecac",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer (L2) SuperNetwork",
+      "company": "Twilio",
+      "raw_location": "Remote - Estonia",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
+      "source": "Greenhouse (twilio)",
+      "id": "822def4c4c3d18f6",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+      "source": "Greenhouse (twilio)",
+      "id": "88617a49762c29ff",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Site Reliability Engineer",
+      "company": "Gusto",
+      "raw_location": "Denver, CO - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8394537",
+      "source": "Greenhouse (gusto)",
+      "id": "b7fdbde0f11cbdd5",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer (Infrastructure)",
+      "company": "Databricks",
+      "raw_location": "Bengaluru, India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+      "source": "Greenhouse (databricks)",
+      "id": "95aefdb681e7dd41",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
     },
     {
       "title": "Applied AI Engineer, Enterprise AI",
@@ -1583,160 +1429,6 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
       "source": "Greenhouse (gitlab)",
       "id": "ade6127d1137e391",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Field Operations Executive",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
-      "source": "Greenhouse (instawork)",
-      "id": "e017afd120397798",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Finance Associate",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4716231006",
-      "source": "Greenhouse (instawork)",
-      "id": "6a3b418365d90715",
-      "role": "Finance & HR",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Hardware Intern — Robotics & AI",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
-      "source": "Greenhouse (instawork)",
-      "id": "99bcbffe31cdcf9b",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "HR Intern",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4686783006",
-      "source": "Greenhouse (instawork)",
-      "id": "dbff171a1c824c49",
-      "role": "Finance & HR",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Internal Coordinator",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646649006",
-      "source": "Greenhouse (instawork)",
-      "id": "c5dc4ff2cea2ea58",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Inventory Management Intern",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646658006",
-      "source": "Greenhouse (instawork)",
-      "id": "1ad0b7039b054148",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "IT Intern – Gadget & Tech Support Operations",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
-      "source": "Greenhouse (instawork)",
-      "id": "706596e442a5621a",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Office Coordinator",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4684058006",
-      "source": "Greenhouse (instawork)",
-      "id": "7673cf7359041fee",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Operations Management Intern",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
-      "source": "Greenhouse (instawork)",
-      "id": "cca856b6f0e56c25",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Product Operations Analyst",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
-      "source": "Greenhouse (instawork)",
-      "id": "4fb459f29fd7fee6",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Quality Check Intern - Hardware",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
-      "source": "Greenhouse (instawork)",
-      "id": "e266c82e00834fbe",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Trainer Intern",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4651150006",
-      "source": "Greenhouse (instawork)",
-      "id": "dc96f8547c42c0d9",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Video Platform Engineer - E3",
-      "company": "Instawork",
-      "raw_location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4713756006",
-      "source": "Greenhouse (instawork)",
-      "id": "4ffb8481708809d5",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Engineer, Infrastructure",
-      "company": "Databricks",
-      "raw_location": "Bengaluru, India",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-      "source": "Greenhouse (databricks)",
-      "id": "95aefdb681e7dd41",
       "role": "Software Engineering",
       "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
@@ -1907,6 +1599,325 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
+      "title": "Accounting Analyst",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8401662",
+      "source": "Greenhouse (stripe)",
+      "id": "a945c09c384d1261",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Accounts Payable Analyst",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8411217",
+      "source": "Greenhouse (stripe)",
+      "id": "596ab6e9634e8f83",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "AR Analyst",
+      "company": "Stripe",
+      "raw_location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8247127",
+      "source": "Greenhouse (stripe)",
+      "id": "af9f20d6dfe803b5",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Corporate Accounting Analyst (Bangalore)",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8273713",
+      "source": "Greenhouse (stripe)",
+      "id": "19e8d7d859194d70",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Credit Risk Operations Associate",
+      "company": "Stripe",
+      "raw_location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8104748",
+      "source": "Greenhouse (stripe)",
+      "id": "1d8a6cc99169e078",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "Finance and Strategy Data Analyst",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8364868",
+      "source": "Greenhouse (stripe)",
+      "id": "c4e652b39d5daedb",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Integration Engineer (Metronome)",
+      "company": "Stripe",
+      "raw_location": "Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175647",
+      "source": "Greenhouse (stripe)",
+      "id": "ddd2af8196600c26",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Monetization Operations Analyst",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8247120",
+      "source": "Greenhouse (stripe)",
+      "id": "127b3fafa8cb92e9",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Processing Cost Analyst",
+      "company": "Stripe",
+      "raw_location": "IN-Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8324207",
+      "source": "Greenhouse (stripe)",
+      "id": "521365362e7cc855",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Social Media, Customer Support Associate",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=7962437",
+      "source": "Greenhouse (stripe)",
+      "id": "d798db761a2dc726",
+      "role": "Marketing & Growth",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "Software Engineer, Core Technology",
+      "company": "Stripe",
+      "raw_location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=7618977",
+      "source": "Greenhouse (stripe)",
+      "id": "ff710d4593a01639",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer, Financial Business Insights",
+      "company": "Stripe",
+      "raw_location": "Bengaluru, India",
+      "url": "https://stripe.com/jobs/search?gh_jid=7543868",
+      "source": "Greenhouse (stripe)",
+      "id": "39729ad21ca846af",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer, Payin",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8185012",
+      "source": "Greenhouse (stripe)",
+      "id": "c9442777fab0f303",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer, Stripe Data Pipeline",
+      "company": "Stripe",
+      "raw_location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209970",
+      "source": "Greenhouse (stripe)",
+      "id": "86e2d00e7f36e4d2",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Third Party Risk Analyst",
+      "company": "Stripe",
+      "raw_location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8189018",
+      "source": "Greenhouse (stripe)",
+      "id": "3d808c98edd6bf53",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Field Marketing Coordinator, Upmarket",
+      "company": "Brex",
+      "raw_location": "Remote",
+      "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
+      "source": "Greenhouse (brex)",
+      "id": "96402e4f223a4a83",
+      "role": "Marketing & Growth",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Field Operations Executive",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "source": "Greenhouse (instawork)",
+      "id": "e017afd120397798",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Finance Associate",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4716231006",
+      "source": "Greenhouse (instawork)",
+      "id": "6a3b418365d90715",
+      "role": "Finance & HR",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "Hardware Intern — Robotics & AI",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
+      "source": "Greenhouse (instawork)",
+      "id": "99bcbffe31cdcf9b",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "HR Intern",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4686783006",
+      "source": "Greenhouse (instawork)",
+      "id": "dbff171a1c824c49",
+      "role": "Finance & HR",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Internal Coordinator",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646649006",
+      "source": "Greenhouse (instawork)",
+      "id": "c5dc4ff2cea2ea58",
+      "role": "Other",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Inventory Management Intern",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646658006",
+      "source": "Greenhouse (instawork)",
+      "id": "1ad0b7039b054148",
+      "role": "Other",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "IT Intern – Gadget & Tech Support Operations",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
+      "source": "Greenhouse (instawork)",
+      "id": "706596e442a5621a",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Office Coordinator",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4684058006",
+      "source": "Greenhouse (instawork)",
+      "id": "7673cf7359041fee",
+      "role": "Other",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Operations Management Intern",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
+      "source": "Greenhouse (instawork)",
+      "id": "cca856b6f0e56c25",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Product Operations Analyst",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
+      "source": "Greenhouse (instawork)",
+      "id": "4fb459f29fd7fee6",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Quality Check Intern - Hardware",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
+      "source": "Greenhouse (instawork)",
+      "id": "e266c82e00834fbe",
+      "role": "Other",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Trainer Intern",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4651150006",
+      "source": "Greenhouse (instawork)",
+      "id": "dc96f8547c42c0d9",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Video Platform Engineer - E3",
+      "company": "Instawork",
+      "raw_location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4713756006",
+      "source": "Greenhouse (instawork)",
+      "id": "4ffb8481708809d5",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
       "title": "Developer Engagement Representative - LATAM (Part-Time Contract)",
       "company": "Roblox",
       "raw_location": "Remote",
@@ -1951,6 +1962,28 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
+      "title": "Air Operations Associate, Chennai",
+      "company": "Flexport",
+      "raw_location": "Chennai, India",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8411338",
+      "source": "Greenhouse (flexport)",
+      "id": "5a65a27be129d27b",
+      "role": "Data & Analytics",
+      "city": "Chennai",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "Air Operations Associate, Gurugram",
+      "company": "Flexport",
+      "raw_location": "Gurugram",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8417156",
+      "source": "Greenhouse (flexport)",
+      "id": "4a4f361eb2aa3f61",
+      "role": "Data & Analytics",
+      "city": "Delhi NCR",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
       "title": "fraud analytics engineer",
       "company": "Cred",
       "raw_location": "bengaluru",
@@ -1971,6 +2004,72 @@
       "role": "Marketing & Growth",
       "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Backend Engineering Intern",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
+      "source": "Lever (fampay)",
+      "id": "8fd3751ef50dbb1e",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/811d4537-ade2-43fa-83c5-e2d07839b402",
+      "source": "Lever (fampay)",
+      "id": "22e08dbcc4f7ff5d",
+      "role": "Data & Analytics",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "People Operations Associate",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
+      "source": "Lever (fampay)",
+      "id": "dc832429e0daf953",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Fresher / Entry-Level"
+    },
+    {
+      "title": "People Operations Intern",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+      "source": "Lever (fampay)",
+      "id": "883bd67ec1b20f51",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Security Engineer 2",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
+      "source": "Lever (fampay)",
+      "id": "fcbda73447b19f63",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Security Engineer Intern",
+      "company": "Fampay",
+      "raw_location": "Bengaluru",
+      "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+      "source": "Lever (fampay)",
+      "id": "8471482dea0450ee",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Internship"
     },
     {
       "title": "Associate - Motor Insurance",
@@ -2248,72 +2347,6 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Backend Engineering Intern",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-      "source": "Lever (fampay)",
-      "id": "8fd3751ef50dbb1e",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/811d4537-ade2-43fa-83c5-e2d07839b402",
-      "source": "Lever (fampay)",
-      "id": "22e08dbcc4f7ff5d",
-      "role": "Data & Analytics",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "People Operations Associate",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
-      "source": "Lever (fampay)",
-      "id": "dc832429e0daf953",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "People Operations Intern",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-      "source": "Lever (fampay)",
-      "id": "883bd67ec1b20f51",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Security Engineer 2",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
-      "source": "Lever (fampay)",
-      "id": "fcbda73447b19f63",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Security Engineer Intern",
-      "company": "Fampay",
-      "raw_location": "Bengaluru",
-      "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-      "source": "Lever (fampay)",
-      "id": "8471482dea0450ee",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Internship"
-    },
-    {
       "title": "Technical Support Engineer",
       "company": "Posthog",
       "raw_location": "Remote",
@@ -2321,17 +2354,6 @@
       "source": "Ashby (posthog)",
       "id": "cbe3527d302cee8e",
       "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Web Designer",
-      "company": "Clerk",
-      "raw_location": "Remote or In-Office in San Francisco",
-      "url": "https://jobs.ashbyhq.com/Clerk/22d74851-1657-4dc6-9a44-b81900131486",
-      "source": "Ashby (clerk)",
-      "id": "5292d3ca3f7bcc7d",
-      "role": "Design (UI/UX)",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
@@ -2347,13 +2369,13 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Field Engineer, Life Sciences",
-      "company": "Cursor",
-      "raw_location": "Remote",
-      "url": "https://jobs.ashbyhq.com/cursor/d02cb5cc-496f-4998-80a7-87c20312c82c",
-      "source": "Ashby (cursor)",
-      "id": "f90a57dfef76cf8c",
-      "role": "Software Engineering",
+      "title": "Web Designer",
+      "company": "Clerk",
+      "raw_location": "Remote or In-Office in San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clerk/22d74851-1657-4dc6-9a44-b81900131486",
+      "source": "Ashby (clerk)",
+      "id": "5292d3ca3f7bcc7d",
+      "role": "Design (UI/UX)",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
@@ -2424,6 +2446,17 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
+      "title": "Field Engineer, Life Sciences",
+      "company": "Cursor",
+      "raw_location": "Remote",
+      "url": "https://jobs.ashbyhq.com/cursor/d02cb5cc-496f-4998-80a7-87c20312c82c",
+      "source": "Ashby (cursor)",
+      "id": "f90a57dfef76cf8c",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies",
       "raw_location": "Worldwide",
@@ -2457,35 +2490,46 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "BI Analyst / BI Developer – Power BI, SQL & DAX (Remote, India)",
-      "company": "Gusti Leder GmbH",
-      "raw_location": "India",
-      "url": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/bi-analyst-bi-developer-power-bi-sql-dax-remote-india",
-      "source": "Himalayas",
-      "id": "c057dad44ac78f6d",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Secondary Packaging Development Coordinator",
-      "company": "Parexel",
-      "raw_location": "India",
-      "url": "https://himalayas.app/companies/parexel/jobs/secondary-packaging-development-coordinator",
-      "source": "Himalayas",
-      "id": "fe0de0e759c91849",
-      "role": "Other",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "DevOps Engineer W/M (remote) 🇪🇺",
-      "company": "Pennylane SAS",
-      "raw_location": "Remote (Remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-223420",
+      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
+      "company": "ALPHA Software GmbH",
+      "raw_location": "Berlin (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
       "source": "Arbeitnow",
-      "id": "6ff9a973dfa816da",
+      "id": "084c067d7fbda2e4",
       "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "raw_location": "Remote (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+      "source": "Arbeitnow",
+      "id": "e500937b37696bc7",
+      "role": "Data & Analytics",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Engineer, Clinical AI Devices",
+      "company": "DeepHealth",
+      "raw_location": "Remote job (Remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
+      "source": "Arbeitnow",
+      "id": "3e5e0d1b301bf1dc",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
+      "company": "SaaStorm",
+      "raw_location": "London (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
+      "source": "Arbeitnow",
+      "id": "5e4a3c4f5f45b0ed",
+      "role": "Marketing & Growth",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
