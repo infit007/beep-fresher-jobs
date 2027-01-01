@@ -1,19 +1,19 @@
 {
-  "last_updated_utc": "2026-12-31T08:13:28.146845+00:00",
-  "last_updated_ist": "31 Dec 2026, 01:43 PM IST",
+  "last_updated_utc": "2027-01-01T08:42:01.598131+00:00",
+  "last_updated_ist": "01 Jan 2027, 02:12 PM IST",
   "stats": {
-    "raw_fetched": 228,
+    "raw_fetched": 226,
     "duplicates_removed": 7,
-    "total_live_jobs": 221,
+    "total_live_jobs": 219,
     "unique_cities_count": 5,
     "sources_breakdown": {
       "Greenhouse ATS": 175,
       "Lever ATS": 33,
       "Ashby ATS": 10,
-      "Remotive": 3,
+      "Remotive": 2,
       "Jobicy": 0,
       "Himalayas": 0,
-      "Arbeitnow": 7
+      "Arbeitnow": 6
     },
     "model_used": "gemini-2.5-flash",
     "prompt_tokens": 0,
@@ -22,29 +22,29 @@
     "cost_this_run_usd": 0.0,
     "est_cost_per_1000_usd": 0.0,
     "est_cost_per_1000_inr": 0.0,
-    "duration_seconds": 156.66
+    "duration_seconds": 148.37
   },
   "jobs": [
     {
-      "title": "Sales Engineer",
-      "company": "Druva",
-      "raw_location": "Pune, Maharashtra, India",
-      "url": "https://www.druva.com/why-druva/explore/careers/jobs/8857583002?gh_jid=8857583002",
-      "source": "Greenhouse (druva)",
-      "id": "31f8c48df892b7d9",
+      "title": "Enterprise Sales Engineer",
+      "company": "Datadog",
+      "raw_location": "Thailand, Remote",
+      "url": "https://careers.datadoghq.com/detail/8458692?gh_jid=8458692",
+      "source": "Greenhouse (datadog)",
+      "id": "0ddbf06fdb29e2bf",
       "role": "Software Engineering",
-      "city": "Pune",
+      "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Consultant- Global Business Operations",
-      "company": "Inmobi",
-      "raw_location": "Bangalore",
-      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8377592",
-      "source": "Greenhouse (inmobi)",
-      "id": "e1822ee2e8ec6297",
-      "role": "Business & Operations",
-      "city": "Bengaluru",
+      "title": "Enterprise Sales Engineer",
+      "company": "Datadog",
+      "raw_location": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8469588?gh_jid=8469588",
+      "source": "Greenhouse (datadog)",
+      "id": "fe76ef368fe6e03a",
+      "role": "Software Engineering",
+      "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -81,6 +81,28 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
+      "title": "Sales Engineer",
+      "company": "Druva",
+      "raw_location": "Pune, Maharashtra, India",
+      "url": "https://www.druva.com/why-druva/explore/careers/jobs/8857583002?gh_jid=8857583002",
+      "source": "Greenhouse (druva)",
+      "id": "31f8c48df892b7d9",
+      "role": "Software Engineering",
+      "city": "Pune",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Consultant- Global Business Operations",
+      "company": "Inmobi",
+      "raw_location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8377592",
+      "source": "Greenhouse (inmobi)",
+      "id": "e1822ee2e8ec6297",
+      "role": "Business & Operations",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
       "title": "Database Reliability Engineer",
       "company": "Rubrik",
       "raw_location": "Bengaluru",
@@ -95,7 +117,7 @@
       "title": "Product Management Intern",
       "company": "Rubrik",
       "raw_location": "Bangalore",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
       "source": "Greenhouse (rubrik)",
       "id": "03a73f9442fb77e0",
       "role": "Product Management",
@@ -180,24 +202,13 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Compliance, International Investigations Associate",
-      "company": "Coinbase",
-      "raw_location": "Remote - Luxembourg",
-      "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
-      "source": "Greenhouse (coinbase)",
-      "id": "8a7548baf8b16154",
+      "title": "Account Development Representative - Canada",
+      "company": "Samsara",
+      "raw_location": "Remote - Canada; Remote - Ontario; Remote - Quebec; Remote - Toronto",
+      "url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
+      "source": "Greenhouse (samsara)",
+      "id": "a37c39116e27fea9",
       "role": "Other",
-      "city": "Remote",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Software Engineer, Security Platform",
-      "company": "Coinbase",
-      "raw_location": "Remote - India",
-      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
-      "source": "Greenhouse (coinbase)",
-      "id": "12d749a1ce40ee2f",
-      "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
@@ -444,13 +455,24 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Scaled Implementation Consultant, Canada",
-      "company": "Samsara",
-      "raw_location": "Remote - Toronto",
-      "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
-      "source": "Greenhouse (samsara)",
-      "id": "a6a3f8e77fa548c7",
+      "title": "Compliance, International Investigations Associate",
+      "company": "Coinbase",
+      "raw_location": "Remote - Luxembourg",
+      "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
+      "source": "Greenhouse (coinbase)",
+      "id": "8a7548baf8b16154",
       "role": "Other",
+      "city": "Remote",
+      "experience_level": "Internship"
+    },
+    {
+      "title": "Software Engineer, Security Platform",
+      "company": "Coinbase",
+      "raw_location": "Remote - India",
+      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+      "source": "Greenhouse (coinbase)",
+      "id": "12d749a1ce40ee2f",
+      "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
@@ -631,23 +653,34 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Enterprise Sales Engineer",
-      "company": "Datadog",
-      "raw_location": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8469588?gh_jid=8469588",
-      "source": "Greenhouse (datadog)",
-      "id": "fe76ef368fe6e03a",
+      "title": "Machine Learning Engineer (L3)",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+      "source": "Greenhouse (twilio)",
+      "id": "f86e4b927f71221d",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Enterprise Sales Engineer",
-      "company": "Datadog",
-      "raw_location": "Thailand, Remote",
-      "url": "https://careers.datadoghq.com/detail/8458692?gh_jid=8458692",
-      "source": "Greenhouse (datadog)",
-      "id": "0ddbf06fdb29e2bf",
+      "title": "Software Engineer (L2) Supernetwork",
+      "company": "Twilio",
+      "raw_location": "Remote - Estonia",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
+      "source": "Greenhouse (twilio)",
+      "id": "822def4c4c3d18f6",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
+      "raw_location": "Remote - India",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
+      "source": "Greenhouse (twilio)",
+      "id": "88617a49762c29ff",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -686,37 +719,26 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Machine Learning Engineer (L3)",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "source": "Greenhouse (twilio)",
-      "id": "f86e4b927f71221d",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
+      "title": "Air Operations Associate, Gurugram",
+      "company": "Flexport",
+      "raw_location": "Gurugram, Haryana, India",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8417156",
+      "source": "Greenhouse (flexport)",
+      "id": "ab7af0ca60f89616",
+      "role": "Data & Analytics",
+      "city": "Delhi NCR",
+      "experience_level": "Fresher / Entry-Level"
     },
     {
-      "title": "Software Engineer (L2) Supernetwork",
-      "company": "Twilio",
-      "raw_location": "Remote - Estonia",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
-      "source": "Greenhouse (twilio)",
-      "id": "822def4c4c3d18f6",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Technical Support Engineer 2",
-      "company": "Twilio",
-      "raw_location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-      "source": "Greenhouse (twilio)",
-      "id": "88617a49762c29ff",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
+      "title": "Ocean Operations Associate, Mumbai",
+      "company": "Flexport",
+      "raw_location": "Mumbai, India",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8484649",
+      "source": "Greenhouse (flexport)",
+      "id": "353b2dad729c0b4f",
+      "role": "Data & Analytics",
+      "city": "Mumbai",
+      "experience_level": "Fresher / Entry-Level"
     },
     {
       "title": "Alliances Field Engineer",
@@ -1401,17 +1423,6 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Sales Engineer",
-      "company": "Gusto",
-      "raw_location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8346979",
-      "source": "Greenhouse (gusto)",
-      "id": "1a0d618c9a2f21be",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
       "title": "Customer Success Engineer, MEA",
       "company": "Gitlab",
       "raw_location": "Remote, KSA",
@@ -1476,28 +1487,6 @@
       "role": "Software Engineering",
       "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Air Operations Associate, Gurugram",
-      "company": "Flexport",
-      "raw_location": "Gurugram, Haryana, India",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8417156",
-      "source": "Greenhouse (flexport)",
-      "id": "ab7af0ca60f89616",
-      "role": "Data & Analytics",
-      "city": "Delhi NCR",
-      "experience_level": "Fresher / Entry-Level"
-    },
-    {
-      "title": "Ocean Operations Associate, Mumbai",
-      "company": "Flexport",
-      "raw_location": "Mumbai, India",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8484649",
-      "source": "Greenhouse (flexport)",
-      "id": "353b2dad729c0b4f",
-      "role": "Data & Analytics",
-      "city": "Mumbai",
-      "experience_level": "Fresher / Entry-Level"
     },
     {
       "title": "Account Development Representative",
@@ -1634,8 +1623,19 @@
     {
       "title": "Technical Services Engineer",
       "company": "Mongodb",
+      "raw_location": "Bengaluru; Gurugram",
+      "url": "https://www.mongodb.com/careers/job?gh_jid=8431899",
+      "source": "Greenhouse (mongodb)",
+      "id": "37c1d222ed87be75",
+      "role": "Software Engineering",
+      "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Technical Services Engineer",
+      "company": "Mongodb",
       "raw_location": "Bengaluru",
-      "url": "https://www.mongodb.com/careers/job?gh_jid=8445058",
+      "url": "https://www.mongodb.com/careers/job?gh_jid=8007613",
       "source": "Greenhouse (mongodb)",
       "id": "4ce2a4ed6a5fce1a",
       "role": "Software Engineering",
@@ -1654,17 +1654,6 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Technical Services Engineer",
-      "company": "Mongodb",
-      "raw_location": "Bengaluru; Gurugram",
-      "url": "https://www.mongodb.com/careers/job?gh_jid=8431899",
-      "source": "Greenhouse (mongodb)",
-      "id": "37c1d222ed87be75",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
       "title": "Technical Services Engineer (Weekend working)",
       "company": "Mongodb",
       "raw_location": "Bengaluru",
@@ -1673,6 +1662,61 @@
       "id": "35ad98bbedb9969a",
       "role": "Software Engineering",
       "city": "Bengaluru",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Compliance Operations Analyst",
+      "company": "Roblox",
+      "raw_location": "Gurugram, Haryana, India",
+      "url": "https://careers.roblox.com/jobs/8444252?gh_jid=8444252",
+      "source": "Greenhouse (roblox)",
+      "id": "a84b9a9d8d8798be",
+      "role": "Data & Analytics",
+      "city": "Delhi NCR",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Developer Engagement Representative - LATAM (Part-Time Contract)",
+      "company": "Roblox",
+      "raw_location": "Remote",
+      "url": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
+      "source": "Greenhouse (roblox)",
+      "id": "3f83343d09b1dfda",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Global Developer Engagement Representative, Part-Time, Contractor",
+      "company": "Roblox",
+      "raw_location": "Remote",
+      "url": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
+      "source": "Greenhouse (roblox)",
+      "id": "ee81d9df1681ebd8",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "raw_location": "Gurugram, Haryana, India",
+      "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
+      "source": "Greenhouse (roblox)",
+      "id": "d4804ee268e8b6c4",
+      "role": "Data & Analytics",
+      "city": "Delhi NCR",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+      "company": "Roblox",
+      "raw_location": "Remote",
+      "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+      "source": "Greenhouse (roblox)",
+      "id": "61843384e1126c9b",
+      "role": "Software Engineering",
+      "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -1819,58 +1863,25 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Compliance Operations Analyst",
-      "company": "Roblox",
-      "raw_location": "Gurugram, Haryana, India",
-      "url": "https://careers.roblox.com/jobs/8444252?gh_jid=8444252",
-      "source": "Greenhouse (roblox)",
-      "id": "a84b9a9d8d8798be",
-      "role": "Data & Analytics",
-      "city": "Delhi NCR",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Developer Engagement Representative - LATAM (Part-Time Contract)",
-      "company": "Roblox",
-      "raw_location": "Remote",
-      "url": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
-      "source": "Greenhouse (roblox)",
-      "id": "3f83343d09b1dfda",
+      "title": "Sales Engineer",
+      "company": "Gusto",
+      "raw_location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8346979",
+      "source": "Greenhouse (gusto)",
+      "id": "1a0d618c9a2f21be",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Global Developer Engagement Representative, Part-Time, Contractor",
-      "company": "Roblox",
-      "raw_location": "Remote",
-      "url": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
-      "source": "Greenhouse (roblox)",
-      "id": "ee81d9df1681ebd8",
+      "title": "fraud analytics engineer",
+      "company": "Cred",
+      "raw_location": "bengaluru",
+      "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
+      "source": "Lever (cred)",
+      "id": "1c8f60d251824fff",
       "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "raw_location": "Gurugram, Haryana, India",
-      "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
-      "source": "Greenhouse (roblox)",
-      "id": "d4804ee268e8b6c4",
-      "role": "Data & Analytics",
-      "city": "Delhi NCR",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
-      "company": "Roblox",
-      "raw_location": "Remote",
-      "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
-      "source": "Greenhouse (roblox)",
-      "id": "61843384e1126c9b",
-      "role": "Software Engineering",
-      "city": "Remote",
+      "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -1924,17 +1935,6 @@
       "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
       "source": "Lever (fampay)",
       "id": "fcbda73447b19f63",
-      "role": "Software Engineering",
-      "city": "Bengaluru",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "fraud analytics engineer",
-      "company": "Cred",
-      "raw_location": "bengaluru",
-      "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "source": "Lever (cred)",
-      "id": "1c8f60d251824fff",
       "role": "Software Engineering",
       "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
@@ -2248,14 +2248,14 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Infrastructure Engineer",
-      "company": "Railway",
-      "raw_location": "Global",
-      "url": "https://jobs.ashbyhq.com/Railway/b8072f95-043f-404d-a313-f0bdf8dd3c81",
-      "source": "Ashby (railway)",
-      "id": "02ef853488cd66ea",
+      "title": "Software Engineer, Ray Core",
+      "company": "Anyscale",
+      "raw_location": "Bengaluru, Karnataka",
+      "url": "https://jobs.ashbyhq.com/anyscale/8b29c5e5-d56f-4c52-8887-a6a1827cf042",
+      "source": "Ashby (anyscale)",
+      "id": "794f363fc16a55f5",
       "role": "Software Engineering",
-      "city": "Remote",
+      "city": "Bengaluru",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -2270,14 +2270,14 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Software Engineer, Ray Core",
-      "company": "Anyscale",
-      "raw_location": "Bengaluru, Karnataka",
-      "url": "https://jobs.ashbyhq.com/anyscale/8b29c5e5-d56f-4c52-8887-a6a1827cf042",
-      "source": "Ashby (anyscale)",
-      "id": "794f363fc16a55f5",
+      "title": "Infrastructure Engineer",
+      "company": "Railway",
+      "raw_location": "Global",
+      "url": "https://jobs.ashbyhq.com/Railway/b8072f95-043f-404d-a313-f0bdf8dd3c81",
+      "source": "Ashby (railway)",
+      "id": "02ef853488cd66ea",
       "role": "Software Engineering",
-      "city": "Bengaluru",
+      "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
@@ -2369,45 +2369,45 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "raw_location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "source": "Remotive",
-      "id": "a3ed7cb65548ff73",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "raw_location": "Homeoffice (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "source": "Arbeitnow",
+      "id": "22b9c21988ff36bc",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Internship Strategy M&A (m/f/d)",
-      "company": "Flip GmbH",
-      "raw_location": "Stuttgart & Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347",
-      "source": "Arbeitnow",
-      "id": "65d2dce8c9e712ae",
-      "role": "Other",
-      "city": "Remote",
-      "experience_level": "Internship"
-    },
-    {
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
       "raw_location": "Homeoffice (Remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
       "source": "Arbeitnow",
-      "id": "febfae1d0101c83a",
+      "id": "838247df8326a268",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
-      "company": "Autexis AG",
-      "raw_location": "Homeoffice (Remote)",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+      "company": "Timetoact Group",
+      "raw_location": "Köln (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
       "source": "Arbeitnow",
-      "id": "a5266b3cfc2ca73f",
+      "id": "cdd321c7366bf4d6",
+      "role": "Software Engineering",
+      "city": "Remote",
+      "experience_level": "Junior (0-2 yrs)"
+    },
+    {
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "raw_location": "Remote job (Remote)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
+      "source": "Arbeitnow",
+      "id": "de65795988ef25f1",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
@@ -2424,34 +2424,12 @@
       "experience_level": "Junior (0-2 yrs)"
     },
     {
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH Personalberatung",
-      "raw_location": "Berlin (Remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "raw_location": "Homeoffice (Remote)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
       "source": "Arbeitnow",
-      "id": "5bb9e63f50b7e0e0",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Technical Support Engineer, L2",
-      "company": "Lemonway",
-      "raw_location": "Poste à distance (Remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
-      "source": "Arbeitnow",
-      "id": "c9dd8bb1730340f5",
-      "role": "Software Engineering",
-      "city": "Remote",
-      "experience_level": "Junior (0-2 yrs)"
-    },
-    {
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "raw_location": "Remote job (Remote)",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
-      "source": "Arbeitnow",
-      "id": "de65795988ef25f1",
+      "id": "a5266b3cfc2ca73f",
       "role": "Software Engineering",
       "city": "Remote",
       "experience_level": "Junior (0-2 yrs)"
